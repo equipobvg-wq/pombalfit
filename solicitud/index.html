@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Solicitud de plaza · Reto Transfórmate · Blanca Pombal</title>
+<meta name="description" content="Solicita tu plaza en el Reto Transfórmate de Blanca Pombal.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#5e1d45">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Solicitud de plaza · Reto Transfórmate">
+<meta property="og:description" content="Cuéntale a Blanca por qué quieres una de las plazas del Reto Transfórmate.">
+<meta property="og:image" content="https://equipobvg-wq.github.io/pombalfit/solicitud/assets/og.jpg">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progreso" role="progressbar" aria-label="Avance de la solicitud" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="barra"></span></div>
+
+<header class="cabecera">
+  <button type="button" class="atras" id="atras" aria-label="Pregunta anterior" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <img src="assets/logo.png" alt="PombalFit" width="150" height="45">
+</header>
+
+<form id="form" novalidate>
+
+  <!-- Portada -->
+  <section class="slide portada" data-paso="inicio">
+    <div class="contenido">
+      <p class="etiqueta">Reto Transfórmate</p>
+      <h1>¿Tienes dudas sobre el Reto Transfórmate?</h1>
+      <p class="sub">Rellena este formulario y mi equipo te ayudará a resolver todas tus dudas.</p>
+      <button type="button" class="cta empezar" data-siguiente>Empezar <span aria-hidden="true">→</span></button>
+    </div>
+  </section>
+
+  <!-- 1 -->
+  <section class="slide" data-paso="lograr">
+    <div class="contenido">
+      <p class="num">1 <span>→</span></p>
+      <label for="lograr" class="pregunta">¿Qué específicamente te gustaría lograr conmigo?</label>
+      <textarea id="lograr" name="lograr" rows="3" maxlength="2000" placeholder="Escribe tu respuesta aquí…"></textarea>
+      <p class="error">Cuéntame qué te gustaría lograr.</p>
+      <div class="acciones"><button type="button" class="ok" data-siguiente>Aceptar <span aria-hidden="true">✓</span></button><span class="pista">pulsa <b>Intro ↵</b></span></div>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide" data-paso="porque">
+    <div class="contenido">
+      <div class="carta">
+        <img src="assets/blanca.jpg" alt="Blanca Pombal" width="72" height="72">
+        <div>
+          <p>Tú ya conoces mi historia.</p>
+          <p>Sabes que durante años fui la última de mi lista, y que lo que de verdad me mueve es ayudar a mujeres como tú, como me habría gustado que me ayudaran a mí cuando mi cuerpo dejó de responder.</p>
+          <p>Voy a recibir muchas solicitudes para entrar en el Reto Transfórmate, y las plazas son limitadas porque quiero acompañar de verdad a cada una. Así que, con total sinceridad, me gustaría saber…</p>
+        </div>
+      </div>
+      <p class="num">2 <span>→</span></p>
+      <label for="porque" class="pregunta">¿Por qué crees que una de estas plazas debería ser para ti?</label>
+      <textarea id="porque" name="porque" rows="3" maxlength="2000" placeholder="Escribe tu respuesta aquí…"></textarea>
+      <p class="error">Cuéntame por qué esta plaza debería ser para ti.</p>
+      <div class="acciones"><button type="button" class="ok" data-siguiente>Aceptar <span aria-hidden="true">✓</span></button><span class="pista">pulsa <b>Intro ↵</b></span></div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide" data-paso="decision">
+    <div class="contenido">
+      <p class="num">3 <span>→</span></p>
+      <p class="pregunta" id="q-decision">¿Qué tan claro tienes la decisión?</p>
+      <div class="opciones" role="radiogroup" aria-labelledby="q-decision">
+        <label class="opcion"><input type="radio" name="decision" value="Lo tengo claro, quiero entrar"><span class="letra">A</span><span>Lo tengo claro, quiero entrar</span></label>
+        <label class="opcion"><input type="radio" name="decision" value="Tengo dudas"><span class="letra">B</span><span>Tengo dudas</span></label>
+      </div>
+      <p class="error">Elige una opción.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide" data-paso="nombre">
+    <div class="contenido">
+      <p class="num">4 <span>→</span></p>
+      <label for="nombre" class="pregunta">Nombre</label>
+      <input id="nombre" name="nombre" type="text" autocomplete="given-name" maxlength="80" placeholder="Tu nombre">
+      <p class="error">Escribe tu nombre.</p>
+      <div class="acciones"><button type="button" class="ok" data-siguiente>Aceptar <span aria-hidden="true">✓</span></button><span class="pista">pulsa <b>Intro ↵</b></span></div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide" data-paso="apellidos">
+    <div class="contenido">
+      <p class="num">5 <span>→</span></p>
+      <label for="apellidos" class="pregunta">Apellidos</label>
+      <input id="apellidos" name="apellidos" type="text" autocomplete="family-name" maxlength="120" placeholder="Tus apellidos">
+      <p class="error">Escribe tus apellidos.</p>
+      <div class="acciones"><button type="button" class="ok" data-siguiente>Aceptar <span aria-hidden="true">✓</span></button><span class="pista">pulsa <b>Intro ↵</b></span></div>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide" data-paso="telefono">
+    <div class="contenido">
+      <p class="num">6 <span>→</span></p>
+      <label for="telefono" class="pregunta">Número de teléfono</label>
+      <p class="ayuda">Con el prefijo de tu país. Te escribiremos por WhatsApp.</p>
+      <input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" maxlength="24">
+      <p class="error" data-error="telefono">Revisa el número: pon el prefijo de tu país y el número completo.</p>
+      <label class="check">
+        <input type="checkbox" id="privacidad">
+        <span>Acepto la <a id="enlace-privacidad" href="https://pombalfit.com/politica-de-privacidad/" target="_blank" rel="noopener">política de privacidad</a> y que el equipo de Blanca me escriba por WhatsApp sobre mi solicitud.</span>
+      </label>
+      <p class="error" data-error="privacidad">Necesitamos tu permiso para poder escribirte.</p>
+      <button class="cta" type="submit" id="enviar">Enviar mi solicitud</button>
+      <p class="error" id="error-envio">No se ha podido enviar. Revisa tu conexión e inténtalo otra vez.</p>
+    </div>
+  </section>
+
+  <!-- Gracias -->
+  <section class="slide gracias" data-paso="gracias">
+    <div class="contenido">
+      <img src="assets/blanca.jpg" alt="" width="110" height="110">
+      <h1>¡Solicitud recibida<span id="gracias-nombre"></span>!</h1>
+      <p>Gracias por abrirte conmigo. Una persona de mi equipo te escribirá por WhatsApp para hablar contigo.</p>
+    </div>
+  </section>
+
+</form>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
